@@ -1,0 +1,23 @@
+# Sensitive files
+.env
+.env.local
+*.key
+*.pem
+routing_token.json
+embed-log.jsonl
+embed-manifest.json
+
+# System files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
+node_modules/
